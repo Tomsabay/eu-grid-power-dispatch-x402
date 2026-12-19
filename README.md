@@ -1,6 +1,7 @@
 # European Grid Electricity Spot Prices & Optimal Compute Dispatch (`x402` + MCP + Python CLI)
 
 [![mcptry](https://mcptry.com/badge/top.stylefuse/quantedge-labs)](https://mcptry.com/servers/top.stylefuse/quantedge-labs)
+[![Settlement-verified on PayAPI Market](https://payapi.market/badge/cme-fedwatch-vs-polymarket-fomc-arbitrage-api.svg)](https://payapi.market/api/cme-fedwatch-vs-polymarket-fomc-arbitrage-api)
 
 Zero-dependency Python 3.10+ engine and live terminal computing **European day-ahead electricity spot prices (EUR/MWh)** across ENTSO-E bidding zones (`DE-LU, FR, NL, BE, ES, IT-North, SE3, NO1, DK1, PL`) via Fraunhofer ISE (`api.energy-charts.info`) plus **UK National Grid Carbon Intensity (`gCO2/kWh`)** and exact cheapest **1h / 3h / 6h optimal dispatch windows** for:
 
